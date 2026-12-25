@@ -1,4 +1,4 @@
-# 🏥 Hospital Emergency Room Data (Excel Project)
+# 🏥 Hospital Emergency Room Dashboard (Excel Project)
 
 An interactive Excel dashboard that tracks emergency room activity (patient volume, wait times, satisfaction, admissions and department referrals) on a single screen, filtered by year and month.
 
