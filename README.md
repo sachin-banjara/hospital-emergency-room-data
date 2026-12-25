@@ -41,7 +41,7 @@ A simple Excel dashboard that gives a monthly view of emergency room activity â€
 
 ## Dashboard Preview
 
-![Hospital ER Dashboard](dashboard-preview-image.png)
+![Hospital ER Dashboard](hospital-er-dashboard.png)
 
 ## What It Shows
 
